@@ -7,6 +7,12 @@ Olá! Sou a Keila, desenvolvedora em formação.
 - Aprendendo programação com curiosidade e dedicação
 - Explorando projetos práticos para crescer como dev
 
+## Tecnologias
+
+- Python
+- Git & GitHub
+- Linha de comando (Terminal)
+
 ## Projetos
 
 | Projeto | Descrição |
